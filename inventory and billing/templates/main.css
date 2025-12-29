@@ -1,0 +1,43 @@
+body {
+    background: #f4f6f9;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.page-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.page-title {
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.table thead {
+    background: linear-gradient(90deg, #4e54c8, #8f94fb);
+    color: white;
+}
+
+.btn-main {
+    background: #4e54c8;
+    color: white;
+    border: none;
+}
+
+.btn-main:hover {
+    background: #3c40a4;
+    color: white;
+}
+
+.form-control, .form-select {
+    border-radius: 10px;
+}
+
+.badge-soft {
+    background: #e8eafc;
+    color: #4e54c8;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
